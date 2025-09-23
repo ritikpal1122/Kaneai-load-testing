@@ -1,0 +1,115 @@
+
+Curl for Create Project 
+
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/projects' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"name":"new 4e3wdsrfewds","description":"wsz","tags":[],"source":"KTM"}'
+
+```
+
+Curl for Folder Create - in this project id constant 
+```curl 'https://test-manager-api.lambdatest.com/api/v1/folder' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"folders":[{"name":"new folder","description":"","entity_id":"01K5BQTADSF8QA3370P8CPN7RC","entity_type":"project"}]}'
+
+  ```
+
+
+
+Curl for test case creation - in this project and folder id will be constant 
+
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/test-cases' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"project_id":"01K5BQTADSF8QA3370P8CPN7RC","test_cases":[{"title":"meqw "}],"folder_id":"01K5BQWY90DZDRVKKKMHGP8CJ9"}'
+
+```
+
+Curl for Test Run Creation 
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/test-run' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"title":"new hai tets run ","objective":"32wesdfverfdcx","test_run_instances":[],"tags":["wefde23wfrs","wefrdsxv","ewrfdvc"],"project_id":"01K5BQTADSF8QA3370P8CPN7RC","is_auteur_generated":false,"milestone_ids":[],"folder_id":"01K5BR0YS04SG3698YKZ3YN7Q1"}'
+
+```
+
+Update test run with Test cases
+
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/test-run/01K5BR1SYWC2K4V3YH8BG4272H?' \
+  -X 'PUT' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"title":"new hai tets run","objective":"32wesdfverfdcx","tags":["wefde23wfrs","wefrdsxv","ewrfdvc"],"test_run_instances":[{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":1,"environment_id":5281},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":2,"environment_id":5283},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":3,"environment_id":5285},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":4,"environment_id":5287},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":5,"environment_id":5288},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":6,"environment_id":5289},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":7,"environment_id":5290},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":8,"environment_id":5291},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":9,"environment_id":5292},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":10,"environment_id":5293},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":11,"environment_id":5294},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":12,"environment_id":6265},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":13,"environment_id":6266},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":14,"environment_id":6436},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":15,"environment_id":6437},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":16,"environment_id":6451},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":17,"environment_id":6520},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":18,"environment_id":6627},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":19,"environment_id":6676},{"test_case_id":"01K5BQZDHNVB0W1E0J5AC43NB9","assignee":0,"priority":"Medium","name":"meqw ","serial_no":20,"environment_id":6853},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":21,"environment_id":5281},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":22,"environment_id":5283},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":23,"environment_id":5285},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":24,"environment_id":5287},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":25,"environment_id":5288},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":26,"environment_id":5289},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":27,"environment_id":5290},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":28,"environment_id":5291},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":29,"environment_id":5292},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":30,"environment_id":5293},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":31,"environment_id":5294},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":32,"environment_id":6265},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":33,"environment_id":6266},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":34,"environment_id":6436},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":35,"environment_id":6437},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":36,"environment_id":6451},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":37,"environment_id":6520},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":38,"environment_id":6627},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":39,"environment_id":6676},{"test_case_id":"01K5BR0MWKS97ESZMYKY6ECVE8","assignee":0,"priority":"Medium","name":"2ws","serial_no":40,"environment_id":6853}],"project_id":"01K5BQTADSF8QA3370P8CPN7RC","milestone_ids":[]}'
+
+```
+
+Curl For Mile Stone 
+
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/milestone' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"project_id":"01K5BQTADSF8QA3370P8CPN7RC","title":"new hai ","description":"weds","test_run_id":["01K5BR1SYWC2K4V3YH8BG4272H"],"tags":["e3rwesfc"],"start_at":"2025-09-17","end_at":"2025-09-17","owned_by":2477217,"attachments":["01K5BRATYZQ83WFJJDX2PWW6W5"]}'
+
+``` 
+
+
+Curl for environment Creation
+
+```
+curl 'https://test-manager-api.lambdatest.com/api/v1/environments' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNDc3MjE3IiwiYXVkIjpbIjQiXSwiZXhwIjoxNzYwNTI4ODU2LCJuYmYiOjE3NTc5MzY4NTYsImlhdCI6MTc1NzkzNjg1NiwianRpIjoiZWI0MzBkYjEtYWEwNC00NDliLWI5ZGUtODc1NmZmOTRlYWJjIiwic2NvcGVzIjoiW10iLCJpZCI6MjQ3NzIxNywiZW1haWwiOiJyaXRpa3BhbEBsYW1iZGF0ZXN0LmNvbSIsInVzZXJuYW1lIjoicml0aWtwYWwiLCJuYW1lIjoiUml0aWsgUGFsIiwib3JnYW5pemF0aW9uX2lkIjo1MjMxMTQsIm9yZ2FuaXphdGlvbl9yb2xlIjoiVXNlciIsImludGVyY29tX3VzZXJfaGFzaCI6ImNjYWEyZDJkYTQ2NjM3Nzc2YzZjMjExNGMxMTAwYTVmNjUxZmJhMGQ1ZTI0YjM0NzA4ZGNkODc4Yjc5YWUxNmIiLCJjcmVhdGVkX2F0IjoiMjAyNS0wMi0yNFQxNjozMjoyMVoifQ.fqLH5c0FZg7FPGCCtxNrMW5fGtvFkFTENV4ynWDYgtv9x1M4YfSPh9DN2Lw7s79KOQnYzbVsDrM_UGt9E-YG-jseVwS8HtTi1d-6-zCXNmvqLJtZny3cdYxTU_yhYA4v56USu7Rjn1FQqXIQmlqYFOWy-ensD3rBl7XpqVBiwYuI5hGVzRfAQsZD1XOEMtJOonFDc_bJiEG44JCpEqoeBtz-UDzMA52VsDMLaAFTdY8S4aGas7cfoddLYeqt9E37Bd1VfFXhX3xpsbZ7ZcGJVYpvla_1Ni3JnREpCJueWpMsAwCaRsWQk7NeUrtKYpqkflRqLuqUJ_0DgbSPujIW89M2XuSWLFgt9jDTkxqizz68H88IomrXhEdlfTEbklo3pdvfU8Hq_CQ95QVIiu-W55nyYu8NIH9MQoKL96-ljYAtebZFAeAfiUnWd4CWu-Z-E4LApY5dOEZpqUF-k0lvjc1GCQqrpPkPy9u1p5ON_55z5i3AtC47a0KZ0-s8NTYss7p5oi9XK4iE096ephTrG2MwxA_MTkd6wWXM3hbEOi2CNwbntFEUm6bTSbfnsOfuh2Q2PDNIzIdb7tfPbbRFAVzyYjyTLhB9ONrNikIyATq1vFG-81XZPWPqN06-xIxO-MG95QOtu4MIyn3Y2YMhZ2hp1fiWT0H0kNR2vE2V9c0' \
+  -H 'Referer: https://test-manager.lambdatest.com/' \
+  -H 'sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36' \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  --data-raw '{"configurations":[{"name":"2qwersfdgc","platform":"desktop","environments":[{"os":"Windows","os_name":"Windows","os_id":"Windows","os_version":"Windows 11","os_version_id":"OSV100021498719908677","browser":"Chrome","browser_id":"BRS100021498722190810","browser_version":"132","browser_version_id":"BRV19216818160455129255","resolution":"2560x1440","resolution_id":"RES100021498719908641","url":"23erfd","platform_type":"web"}],"id":null}]}'
+
+```
+
+

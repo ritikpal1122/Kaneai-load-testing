@@ -1,0 +1,129 @@
+# POST API Load Testing Configuration - STAGING ENVIRONMENT
+# Copy this file to .env and update with your actual values
+
+# ============================================================================
+# AUTHENTICATION (REQUIRED)
+# ============================================================================
+# Basic Authentication credentials for staging environment
+USERNAME=your_username_here
+PASSWORD=your_password_here
+
+# ============================================================================
+# API ENDPOINTS (REQUIRED)
+# ============================================================================
+# Base URL for LambdaTest Test Manager API (Staging Environment)
+BASE_URL=https://stage-test-manager-api.lambdatestinternal.com
+
+# ============================================================================
+# CONSTANT RESOURCE IDs (REQUIRED for staging environment)
+# ============================================================================
+# Constant project ID for folder creation and other operations
+CONSTANT_PROJECT_ID=01K5EEY2Q029MGZRMNVPH0VWNF
+
+# Constant folder ID for test case creation
+CONSTANT_FOLDER_ID=01K5BQWY90DZDRVKKKMHGP8CJ9
+
+# ============================================================================
+# POST LOAD TEST CONFIGURATION
+# ============================================================================
+# Number of concurrent users for POST operations
+POST_USERS=10
+
+# How many users to spawn per second
+POST_SPAWN_RATE=5
+
+# Test duration in seconds
+POST_RUNTIME=300
+
+# Auto-start test without confirmation prompt (true/false)
+POST_AUTO_START=false
+
+# ============================================================================
+# THROUGHPUT TARGETS (for monitoring - do not change)
+# ============================================================================
+# These are the target throughput rates the test aims to achieve:
+# - Project Creation: 200+ ops/sec
+# - Folder Creation: 200+ ops/sec  
+# - Test Case Creation: 180+ ops/sec
+# - Test Run Creation: 160+ ops/sec
+# - Test Case Updates: 1000+ ops/sec (V2 API)
+# - Environment Creation: 100+ ops/sec
+# - Milestone Creation: 120+ ops/sec
+
+# ============================================================================
+# PERFORMANCE PROFILES
+# ============================================================================
+# Copy one of these profiles by setting the POST_* variables above
+
+# LIGHT LOAD (Good for initial testing)
+# POST_USERS=3
+# POST_SPAWN_RATE=1
+# POST_RUNTIME=120
+
+# MEDIUM LOAD (Realistic usage)
+# POST_USERS=8
+# POST_SPAWN_RATE=2
+# POST_RUNTIME=600
+
+# HEAVY LOAD (Performance testing)
+# POST_USERS=15
+# POST_SPAWN_RATE=5
+# POST_RUNTIME=300
+
+# STRESS LOAD (Breaking point testing)
+# POST_USERS=25
+# POST_SPAWN_RATE=10
+# POST_RUNTIME=180
+
+# ============================================================================
+# USAGE EXAMPLES
+# ============================================================================
+# 1. Quick test with light load:
+#    export POST_USERS=3 && export POST_SPAWN_RATE=1 && export POST_RUNTIME=120
+#    python3 run_post_load_test.py
+
+# 2. Performance test with heavy load:
+#    export POST_USERS=15 && export POST_SPAWN_RATE=5 && export POST_RUNTIME=300  
+#    python3 run_post_load_test.py
+
+# 3. Interactive web UI mode:
+#    python3 run_post_load_test.py --web
+
+# 4. Auto-start without prompts:
+#    export POST_AUTO_START=true
+#    python3 run_post_load_test.py
+
+# ============================================================================
+# STAGING SPECIFIC NOTES
+# ============================================================================
+# This configuration is optimized for the staging environment with:
+# - Bearer Token authentication
+# - V2 API endpoints for test case updates
+# - Staging-specific project and folder IDs
+# - Enhanced test case update payloads with random data generation
+
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+# If you get authentication errors:
+# 1. Ensure API_TOKEN is valid and not expired
+# 2. Check that the token has necessary permissions for staging environment
+# 3. Verify the token is for the correct organization (33643378)
+
+# If you get rate limiting errors (HTTP 429):
+# 1. Reduce POST_USERS or POST_SPAWN_RATE
+# 2. Increase POST_RUNTIME to spread load over longer period
+# 3. Contact LambdaTest support for staging rate limit increases
+
+# If you get dependency errors (missing project/folder IDs):
+# 1. Ensure CONSTANT_PROJECT_ID and CONSTANT_FOLDER_ID are set correctly
+# 2. Verify the project and folder exist in staging environment
+# 3. Check that the API token has access to these resources
+
+# ============================================================================
+# SECURITY NOTES
+# ============================================================================
+# - Never commit your .env file to version control
+# - Keep your API token secure and rotate it regularly
+# - Use appropriate user counts to avoid overwhelming the staging API
+# - Monitor your API usage to stay within quotas

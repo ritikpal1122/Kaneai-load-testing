@@ -1,9 +1,0 @@
-run = "python start_replit.py"
-entrypoint = "start_replit.py"
-
-[nix]
-channel = "stable-23_11"
-
-[deployment]
-run = ["sh", "-c", "python start_web_ui.py"]
-deploymentTarget = "cloudrun"
